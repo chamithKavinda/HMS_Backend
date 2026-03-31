@@ -8,17 +8,11 @@ Built using **Java**, **Spring Boot**, and **MySQL**, this system powers full CR
 
 ## 📑 Table of Contents
 
-1. [Features](#features)
-2. [Tech Stack](#tech-stack)
-3. [System Modules](#system-modules)
-4. [Getting Started](#getting-started)
-   - [Prerequisites](#prerequisites)
-   - [Installation](#installation)
-5. [Project Structure](#project-structure)
-6. [API Documentation](#api-documentation)
-7. [Future Improvements](#future-improvements)
-8. [License](#license)
-9. [Contact](#contact)
+1. [Features](#-features)
+2. [Tech Stack](#-tech-stack)
+3. [System Modules](#-system-modules)
+4. [License](#license)
+5. [Contact](#contact)
 
 ---
 
@@ -89,30 +83,19 @@ Make sure you have installed:
 
 ---
 
-### 📥 Installation
+### Frontend Repository
 
-1. Clone the repository:
-
-```bash
-git clone https://github.com/chamithKavinda/Hospital-Management-Backend.git
-
+You can find the frontend repository for the SessionsPRO System at the following link:[Hospital Management System Frontend](https://github.com/chamithKavinda/Hospital-Management-System-Frontend)
 
 ---
 
-## Frontend Repository
-
-You can find the frontend repository for the SessionsPRO System at the following link:  
-[Hospital Management System Frontend](https://github.com/chamithKavinda/Hospital-Management-System-Frontend)
-
----
-
-## License
+### License
 
 This project is licensed under the MIT License. See the [License File](https://github.com/chamithKavinda/Hospital-Management-System-Backend/tree/master?tab=MIT-1-ov-file) for details.
 
 ---
 
-## Contact
+### Contact
 
 For questions or support, please contact:
 
